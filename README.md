@@ -301,7 +301,7 @@ AI assistance does not replace the team's responsibility for validating results 
 Install the dependencies:
 
 ```bash
-python -m pip install numpy pandas matplotlib scikit-learn==1.9.1 seaborn ipython ipykernel
+python -m pip install -r requirements.txt
 ```
 
 ## **Notebooks**
