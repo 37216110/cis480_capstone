@@ -1,5 +1,5 @@
 # AI4I 2020 Predictive Maintenance Dataset
-A synthetic dataset representing predicitve maintenance data for industry. Distributed to allow for predictive modeling testing and educational purposes. Dataset consists of 10,000 observations with 14 features of manufacturing conditions and machine failure results.
+A synthetic dataset representing predictive maintenance data for industry. Distributed to allow for predictive modeling testing and educational purposes. Dataset consists of 10,000 observations with 14 features of manufacturing conditions and machine failure results.
 
 #### Dataset Link
 <!-- info: Provide a link to the dataset: -->
@@ -78,7 +78,7 @@ N/A
 <!-- scope: telescope -->
 <!-- info: Select ***all applicable**** subjects contained the dataset: -->
 - Synthetically generated data
-- Data about machine failures for predicitve maintenance
+- Data about machine failures for predictive maintenance
 
 #### Dataset Snapshot
 <!-- scope: periscope -->
@@ -142,7 +142,7 @@ collection was intentional or unintentional.
 
 Use additional notes to capture any other relevant information or
 considerations. -->
-No senstive data.
+No sensitive data.
 
 
 #### Security and Privacy Handling
@@ -330,7 +330,7 @@ out for, or other relevant information or considerations. -->
 ```
 
 
-## Access, Rentention, & Wipeout
+## Access, Retention, & Wipeout
 ### Access
 #### Access Type
 <!-- scope: telescope -->
