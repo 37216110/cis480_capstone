@@ -273,6 +273,16 @@ Key resources:
 
 Additional boundary-testing evidence and issue documentation will be linked once committed.
 
+## Project Documentation
+
+- [Data Card](docs/data_card.md)
+- [Model Card](docs/model_card.md)
+- [Final Acceptance and Validation Record](docs/acceptance_record.md)
+- [Project Handoff and Known Issues](docs/handoff.md)
+- [Dependency Requirements](requirements.txt)
+- [Modeling Notebooks](notebooks/modeling/)
+-
+
 ## **Data Source**
 
 UCI Machine Learning Repository — AI4I 2020 Predictive Maintenance Dataset.
