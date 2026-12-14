@@ -131,10 +131,12 @@ Tableau was used to explore relationships between manufacturing operating condit
 
 The visualization workbook includes:
 
-- Air temperature versus process temperature.
-- Torque versus rotational speed for product type H.
+- Air temperature versus process temperature for product type L.
+- Air temperature versus process temperature for product type M.
+- Air temperature versus process temperature for product type H.
 - Torque versus rotational speed for product type L.
 - Torque versus rotational speed for product type M.
+- Torque versus rotational speed for product type H.
 
 These visualizations support exploratory analysis and help identify differences in operating conditions across product types.
 
